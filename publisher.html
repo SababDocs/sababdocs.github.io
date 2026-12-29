@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SABAB Publisher</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; max-width: 42rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  h1 { font-size: 1.7rem; margin: 0 0 .25rem; }
+  .sub { opacity: .75; margin: 0 0 2rem; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
+  ul { padding-left: 1.2rem; }
+  footer { margin-top: 3rem; font-size: .9rem; opacity: .75; }
+</style>
+</head>
+<body>
+<h1>SABAB Publisher</h1>
+<p class="sub">A private tool of SABAB, the Hindi documentary channel on YouTube (<a href="https://www.youtube.com/@SababDocs">@SababDocs</a>).</p>
+
+<p>SABAB Publisher is a small program that runs on the SABAB producer's own computer. It uploads SABAB's own finished films and Shorts to the SABAB channel through YouTube's official API, exactly as the channel owner has approved them beforehand.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Uploads a video that SABAB has made to the SABAB channel, with the title, description, tags, language, category, audience setting, altered-content disclosure and a declaration that the video contains no paid product placement, as the channel owner approved. It uploads only videos without paid product placement, and it does not buy advertising or promotion for any video.</li>
+  <li>Uploads every video as private. Where the channel owner has approved a release time for a video, it sets that time at upload, and YouTube makes the video public at that time.</li>
+  <li>Sets the video's cover image.</li>
+  <li>For a video whose release the channel owner has approved: adds the video's subtitle file, and posts one comment in the channel's own name (for example the link to the playlist the film belongs to).</li>
+  <li>Looks through the channel's own uploads first, so that nothing is uploaded twice, and reads each new video back from YouTube to check that it arrived as approved.</li>
+</ul>
+
+<h2>What it does not do</h2>
+<ul>
+  <li>It is not offered to the public and has no other users. Only the SABAB channel's owner can authorise it.</li>
+  <li>It uploads nothing that the channel owner has not explicitly approved beforehand, file by file, and it runs only on his own computer.</li>
+  <li>It does not edit or delete videos that are already on the channel. It does not replace or delete subtitle tracks. It does not read, reply to, edit, moderate or delete comments; the one comment it can post is the channel's own, on the channel's own video.</li>
+  <li>It does not read the channel's analytics, and it collects nothing about viewers.</li>
+  <li>The tool itself communicates only with Google's services: it sends the channel owner's own video and its details to YouTube and reads the result back. Separately, the channel owner prepares and checks uploads with an AI assistant (Claude, a service of Anthropic), whose processing takes place on Anthropic's systems; what that assistant can and cannot see is set out in the privacy policy.</li>
+</ul>
+
+<h2>Privacy</h2>
+<p>How the tool handles data is set out in its <a href="publisher-privacy.html">privacy policy</a>.</p>
+
+<h2 id="terms">Terms of use</h2>
+<p>This tool is for the channel owner’s authorised internal use only. By using it, the user agrees to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Use is subject to the <a href="publisher-privacy.html">privacy policy</a>. The tool is independently operated by SABAB and is not a Google or YouTube product.</p>
+
+<h2>Contact</h2>
+<p>SABAB: <a href="mailto:sababdocs@gmail.com">sababdocs@gmail.com</a></p>
+
+<footer>SABAB Publisher uses YouTube API Services. See the <a href="#terms">terms of use</a> and <a href="publisher-privacy.html">privacy policy</a>. Its use is subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. SABAB's separate tool for reading the channel's statistics is described <a href="./">here</a>.</footer>
+</body>
+</html>
